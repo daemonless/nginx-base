@@ -13,6 +13,12 @@ build:
       args:
         BASE_VERSION: "15.1-latest"
       aliases: ["15-latest", "pkg-latest"]
+    - tag: "15.2"
+      args:
+        BASE_VERSION: "15.2"
+    - tag: "15.2-latest"
+      args:
+        BASE_VERSION: "15.2-latest"
 
 cit:
   mode: shell

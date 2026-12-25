@@ -11,7 +11,7 @@ x-daemonless:
   user: "root"
   upstream_binary: false
   appjail: true
-  
+
   docs: {}
 
 services: {}
