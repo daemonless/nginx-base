@@ -20,10 +20,10 @@ Shared base image for Nginx-based applications.
 ## Version Tags
 | Tag | Description | Best For |
 | :--- | :--- | :--- |
-| `15` / `15-quarterly` / `15.1` / `latest` / `pkg` | **FreeBSD Port**. Built from FreeBSD packages. | Production stability. |
-| `15-latest` / `15.1-latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `15.2` | **FreeBSD Port**. Built from FreeBSD packages. | Production stability. |
-| `15.2-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `15.1` | **FreeBSD Port**. Built from FreeBSD packages. | Production stability. |
+| `15.1-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `15` / `15-quarterly` / `15.2` / `latest` / `pkg` | **FreeBSD Port**. Built from FreeBSD packages. | Production stability. |
+| `15-latest` / `15.2-latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `root` — the service process stays root by design, not dropped to `bsd`
