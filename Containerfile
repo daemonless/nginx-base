@@ -19,9 +19,11 @@ LABEL org.opencontainers.image.title="nginx-base" \
 # Install nginx
 # Note: umask 022 ensures directories are created with correct permissions
 RUN umask 022 && pkg update && \
+    pkg upgrade -y && \
     pkg install -y ${PACKAGES} && \
     pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite \
+      /etc/hosts.pkgnew /etc/resolv.conf.pkgnew
 
 # Build FreeBSD 14 compat shim: exports setgroups@FBSD_1.8 via direct syscall.
 # FreeBSD 15 pkg binaries reference setgroups@@FBSD_1.8; on FreeBSD 14 only
@@ -34,7 +36,8 @@ RUN pkg install -y FreeBSD-clang FreeBSD-clibs-dev && \
     -o /usr/local/lib/libfbsd14compat.so /tmp/fbsd14compat.c && \
     rm /tmp/fbsd14compat.c /tmp/fbsd14compat.map && \
     pkg remove -y FreeBSD-clang FreeBSD-clibs-dev && \
-    pkg clean -ay
+    pkg clean -ay && \
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* /var/db/pkg/repo-*.sqlite
 
 # Create directories (ownership set at runtime by cont-init)
 RUN mkdir -p /var/log/nginx /usr/local/www/html
