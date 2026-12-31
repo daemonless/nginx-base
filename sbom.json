@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T17:48:50Z",
+  "generated": "2026-12-31T09:01:06Z",
   "image": "nginx-base",
   "tags": {
     "15.1-amd64": {
       "app_version": "15.1",
       "arch": "amd64",
-      "generated": "2026-12-27T17:47:31Z",
+      "generated": "2026-12-31T08:59:25Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -258,6 +258,13 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "daemonless-tools",
+            "version": "0.1.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "dsu",
             "version": "0.1.1"
           },
@@ -315,7 +322,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 42,
+        "freebsd": 43,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -323,13 +330,13 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 42
+        "total": 43
       }
     },
     "15.1-latest-amd64": {
       "app_version": "15.1",
       "arch": "amd64",
-      "generated": "2026-12-27T17:46:15Z",
+      "generated": "2026-12-31T08:56:41Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -582,6 +589,13 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "daemonless-tools",
+            "version": "0.1.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "dsu",
             "version": "0.1.1"
           },
@@ -597,7 +611,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.9_3,3"
+            "version": "1.30.9_4,3"
           },
           {
             "licenses": [
@@ -639,7 +653,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 42,
+        "freebsd": 43,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -647,13 +661,13 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 42
+        "total": 43
       }
     },
     "15.2-amd64": {
       "app_version": "15.2",
       "arch": "amd64",
-      "generated": "2026-12-27T17:47:55Z",
+      "generated": "2026-12-31T08:59:58Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -894,6 +908,13 @@
             ],
             "name": "ca_root_nss",
             "version": "3.135"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.0"
           },
           {
             "licenses": [
@@ -956,7 +977,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 41,
+        "freebsd": 42,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -964,13 +985,13 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 41
+        "total": 42
       }
     },
     "15.2-latest-amd64": {
       "app_version": "15.2",
       "arch": "amd64",
-      "generated": "2026-12-27T17:45:49Z",
+      "generated": "2026-12-31T08:56:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1216,6 +1237,13 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "daemonless-tools",
+            "version": "0.1.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "dsu",
             "version": "0.1.1"
           },
@@ -1231,7 +1259,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.9_3,3"
+            "version": "1.30.9_4,3"
           },
           {
             "licenses": [
@@ -1273,7 +1301,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 41,
+        "freebsd": 42,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -1281,7 +1309,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 41
+        "total": 42
       }
     }
   }
