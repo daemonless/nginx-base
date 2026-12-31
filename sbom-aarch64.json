@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-31T17:59:12Z",
+  "generated": "2026-12-31T18:29:05Z",
   "image": "nginx-base",
   "tags": {
     "15.1-aarch64": {
       "app_version": "15.1",
       "arch": "aarch64",
-      "generated": "2026-12-31T17:55:30Z",
+      "generated": "2026-12-31T18:25:30Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -336,7 +336,7 @@
     "15.1-latest-aarch64": {
       "app_version": "15.1",
       "arch": "aarch64",
-      "generated": "2026-12-31T17:55:34Z",
+      "generated": "2026-12-31T18:25:33Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -667,7 +667,7 @@
     "15.2-aarch64": {
       "app_version": "15.2",
       "arch": "aarch64",
-      "generated": "2026-12-31T17:55:38Z",
+      "generated": "2026-12-31T18:25:37Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -991,7 +991,7 @@
     "15.2-latest-aarch64": {
       "app_version": "15.2",
       "arch": "aarch64",
-      "generated": "2026-12-31T17:55:42Z",
+      "generated": "2026-12-31T18:25:41Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
