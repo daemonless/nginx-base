@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-31T17:31:59Z",
+  "generated": "2027-01-02T11:14:45Z",
   "image": "nginx-base",
   "tags": {
     "15.1-amd64": {
       "app_version": "15.1",
       "arch": "amd64",
-      "generated": "2026-12-31T17:31:22Z",
+      "generated": "2027-01-02T11:13:13Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -259,7 +259,7 @@
               "BSD2CLAUSE"
             ],
             "name": "daemonless-tools",
-            "version": "0.1.1"
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -336,7 +336,7 @@
     "15.1-latest-amd64": {
       "app_version": "15.1",
       "arch": "amd64",
-      "generated": "2026-12-31T17:28:17Z",
+      "generated": "2027-01-02T11:11:18Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -590,7 +590,7 @@
               "BSD2CLAUSE"
             ],
             "name": "daemonless-tools",
-            "version": "0.1.1"
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -611,7 +611,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.9_4,3"
+            "version": "1.30.9_5,3"
           },
           {
             "licenses": [
@@ -667,7 +667,7 @@
     "15.2-amd64": {
       "app_version": "15.2",
       "arch": "amd64",
-      "generated": "2026-12-31T17:30:03Z",
+      "generated": "2027-01-02T11:13:55Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -914,7 +914,7 @@
               "BSD2CLAUSE"
             ],
             "name": "daemonless-tools",
-            "version": "0.1.1"
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -991,7 +991,7 @@
     "15.2-latest-amd64": {
       "app_version": "15.2",
       "arch": "amd64",
-      "generated": "2026-12-31T17:29:04Z",
+      "generated": "2027-01-02T11:11:03Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1238,7 +1238,7 @@
               "BSD2CLAUSE"
             ],
             "name": "daemonless-tools",
-            "version": "0.1.1"
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -1259,7 +1259,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.9_4,3"
+            "version": "1.30.9_5,3"
           },
           {
             "licenses": [
